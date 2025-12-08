@@ -8,7 +8,6 @@ COPY req.txt .x
 RUN pip install --upgrade pip && \
     pip install -r req.txt
 
-COPY nginx/nginx.conf /etc/nginx/conf.d/
 
 COPY courses_app .
 
